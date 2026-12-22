@@ -12,7 +12,7 @@ Portal para subir, listar y eliminar archivos de audio. Los archivos van directo
 
 `Python` `FastAPI` `boto3` `Amazon S3` `DynamoDB` `React`
 
-Proyecto académico, junio de 2026.
+Proyecto académico para el ramo Arquitectura Multi Cloud, junio de 2026.
 
 ### [SVTI Contenedores](https://github.com/DanielIgnaMora/svti-caso-de-estudio)
 
