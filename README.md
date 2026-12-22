@@ -20,10 +20,6 @@ Sistema que detecta contenedores en video en vivo, lee su número, lo valida con
 
 `Python` `PyTorch` `YOLO` `EasyOCR` `OpenCV` `SQLite`
 
-## Próximo proyecto
-
-Mi tesis de 2027 es un sistema de seguimiento de compras y cotizaciones para Crea Fab, de INACAP. Está planificado con Kotlin para Android y Supabase, e integrado con su plataforma de inventario.
-
 ## Herramientas que he usado
 
 - **Backend:** Python, FastAPI, SQL, SQLite, Amazon S3 y DynamoDB
