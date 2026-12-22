@@ -28,6 +28,11 @@ Sistema que detecta contenedores en video en vivo, lee su número, lo valida con
 - **Análisis de datos:** R y Power BI
 - **Entorno:** Git y Linux
 
+## Cursos y certificados en seguridad
+
+- **[ISO/IEC 27001:2022 Lead Auditor](https://www.credly.com/badges/275b3cc9-303f-4dee-a8a2-99c0350fa6dc)**, Mastermind Assurance, mayo de 2025. Curso y examen aprobados.
+- **Ciberseguridad para Redes de Datos: Marco Legal, Estándares, y Respuesta ante Incidentes**, Universidad de Santiago de Chile, enero de 2026. Curso en línea de 12 horas.
+
 ## Más allá del código
 
 Desde septiembre de 2025 participo en Crea Empresas, de INACAP: partí como voluntario y en marzo de 2026 pasé a ser ayudante. Hasta diciembre de 2025 también fui voluntario en Crea Fab. He gestionado documentación y la comunicación con los mentores que se incorporan. En noviembre de 2025 dicté un taller práctico de impresión 3D para docentes del proyecto NODOLAB del Ministerio de Educación.
