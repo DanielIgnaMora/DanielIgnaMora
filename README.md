@@ -1,10 +1,10 @@
 # Daniel Mora Fuentes
 
-Estudiante de Informática en INACAP, en Concepción, Chile. En 2027 curso mi último año y busco práctica profesional o mi primer empleo en desarrollo de software: presencial o híbrido en Biobío, o remoto.
+Estudiante de Ingeniería en Informática en INACAP, en Concepción, Chile. En 2027 curso mi último año y busco práctica profesional o mi primer empleo en desarrollo de software: presencial o híbrido en Biobío, o remoto.
 
 Mi foco es el desarrollo backend con Python: APIs con FastAPI y servicios de AWS. Como complemento, trabajo en visión artificial aplicada.
 
-## Proyecto destacado
+## Proyectos
 
 ### [ArchivaCloud](https://github.com/DanielIgnaMora/archivacloud-p03)
 
@@ -13,6 +13,12 @@ Portal para subir, listar y eliminar archivos de audio. Los archivos van directo
 `Python` `FastAPI` `boto3` `Amazon S3` `DynamoDB` `React`
 
 Proyecto académico, junio de 2026.
+
+### [SVTI Contenedores](https://github.com/DanielIgnaMora/svti-caso-de-estudio)
+
+Sistema que detecta contenedores en el video de tres cámaras, lee su número, lo valida con la norma ISO 6346 y clasifica su estado. Lo desarrollé entre abril y diciembre de 2026. El código es privado, pero el repositorio explica la arquitectura, las decisiones técnicas y los resultados medidos.
+
+`Python` `PyTorch` `YOLO` `EasyOCR` `OpenCV` `SQLite`
 
 ## Próximo proyecto
 
