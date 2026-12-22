@@ -2,7 +2,7 @@
 
 Estudiante de Informática en INACAP, en Concepción, Chile. En 2027 curso mi último año y busco práctica profesional o mi primer empleo en desarrollo de software: presencial o híbrido en Biobío, o remoto.
 
-Trabajo principalmente con Python, en APIs con FastAPI, almacenamiento en AWS y visión artificial.
+Mi foco es el desarrollo backend con Python: APIs con FastAPI y servicios de AWS. Como complemento, trabajo en visión artificial aplicada.
 
 ## Proyecto destacado
 
@@ -20,10 +20,11 @@ Mi tesis de 2027 es un sistema de seguimiento de compras y cotizaciones para Cre
 
 ## Herramientas que he usado
 
-- **Backend y datos:** Python, FastAPI, SQL, SQLite, AWS S3, DynamoDB, R y Power BI
+- **Backend:** Python, FastAPI, SQL, SQLite, Amazon S3 y DynamoDB
+- **Frontend y móvil:** React, React Native con Expo y Kotlin
 - **Visión artificial:** PyTorch, Ultralytics YOLO, OpenCV y EasyOCR
-- **Móvil y web:** Kotlin, React Native con Expo y React
-- **Entorno:** Git, Kali Linux y VirtualBox
+- **Análisis de datos:** R y Power BI
+- **Entorno:** Git y Linux
 
 ## Más allá del código
 
