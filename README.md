@@ -1,6 +1,6 @@
 # Daniel Mora Fuentes
 
-Estudiante de Ingeniería en Informática en INACAP, en Concepción, Chile. En 2027 curso mi último año y busco práctica profesional o mi primer empleo en desarrollo de software: presencial o híbrido en Biobío, o remoto.
+Estudiante de Ingeniería en Informática en INACAP, en Concepción, Chile. En 2027 curso mi último año.
 
 Mi foco es el desarrollo backend con Python: APIs con FastAPI y servicios de AWS. Como complemento, trabajo en visión artificial aplicada.
 
@@ -30,7 +30,7 @@ Sistema que detecta contenedores en video en vivo, lee su número, lo valida con
 
 ## Más allá del código
 
-Desde septiembre de 2025 hago voluntariado en Crea Empresas, de INACAP, y hasta diciembre de ese año también colaboré en Crea Fab. He gestionado documentación y la comunicación con los mentores que se incorporan. En noviembre de 2025 dicté un taller práctico de impresión 3D para docentes del proyecto NODOLAB del Ministerio de Educación.
+Desde septiembre de 2025 participo en Crea Empresas, de INACAP: partí como voluntario y en 2026 pasé a ser ayudante. Hasta diciembre de 2025 también fui voluntario en Crea Fab. He gestionado documentación y la comunicación con los mentores que se incorporan. En noviembre de 2025 dicté un taller práctico de impresión 3D para docentes del proyecto NODOLAB del Ministerio de Educación.
 
 ## Contacto
 
