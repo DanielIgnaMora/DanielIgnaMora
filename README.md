@@ -16,7 +16,7 @@ Proyecto académico, junio de 2026.
 
 ### [SVTI Contenedores](https://github.com/DanielIgnaMora/svti-caso-de-estudio)
 
-Sistema que detecta contenedores en el video de tres cámaras, lee su número, lo valida con la norma ISO 6346 y clasifica su estado. Lo desarrollé entre abril y diciembre de 2026. El código es privado, pero el repositorio explica la arquitectura, las decisiones técnicas y los resultados medidos.
+Sistema que detecta contenedores en video en vivo, lee su número, lo valida con la norma ISO 6346 y clasifica su estado. Lo desarrollé entre abril y diciembre de 2026. El código es privado, pero el repositorio explica la arquitectura, las decisiones técnicas y los resultados medidos.
 
 `Python` `PyTorch` `YOLO` `EasyOCR` `OpenCV` `SQLite`
 
@@ -34,7 +34,7 @@ Mi tesis de 2027 es un sistema de seguimiento de compras y cotizaciones para Cre
 
 ## Más allá del código
 
-Hago voluntariado en Crea Empresas y Crea Fab, de INACAP, donde gestiono documentación y la comunicación con los mentores que se incorporan. En noviembre de 2025 dicté un taller práctico de impresión 3D para docentes del proyecto NODOLAB del Ministerio de Educación.
+Desde septiembre de 2025 hago voluntariado en Crea Empresas, de INACAP, y hasta diciembre de ese año también colaboré en Crea Fab. He gestionado documentación y la comunicación con los mentores que se incorporan. En noviembre de 2025 dicté un taller práctico de impresión 3D para docentes del proyecto NODOLAB del Ministerio de Educación.
 
 ## Contacto
 
